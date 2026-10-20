@@ -28,12 +28,13 @@
 
 **Building Plugins**
 - [[Plugin Quick Start]]
-- The Manifest *(coming soon)*
-- The SDK *(coming soon)*
-- Building a Game *(coming soon)*
-- Pictures, Sounds and Client Code *(coming soon)*
-- Testing and Releasing *(coming soon)*
-- Other Languages *(coming soon)*
+- [[The Manifest]]
+- [[The SDK]]
+- [[Building a Game]]
+- [[Pictures and Sounds]]
+- [[Client Code]]
+- [[Testing and Releasing]]
+- [[Other Languages]]
 
 **Contributing**
 - Building from Source *(coming soon)*

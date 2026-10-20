@@ -108,7 +108,7 @@ As the owner, or with the **Manage Plugins** permission:
 2. Type `you/hello-bot` (your GitHub user and repo) and press **Enter**. Concord downloads the right zip for the server's system, checks it, and starts it with no restart.
 3. In **Channels**, create a channel and choose **Hello Bot** as its type, then say `!roll 2d6` there.
 
-To have a bot answer @mentions in channels it doesn't own as well, add the `mention_enabled`, `mention_trigger` and `mention_channels` settings to its manifest. The Manifest *(coming soon)* has the details.
+To have a bot answer @mentions in channels it doesn't own as well, add the `mention_enabled`, `mention_trigger` and `mention_channels` settings to its manifest. [[The Manifest]] has the details.
 
 **Before you publish:** you can try an unreleased build on a server you run. Unzip one of the `dist/` zips into the server's `Plugins/` folder (so you get `Plugins/hello-bot/plugin.toml`), then press **S** in **Server Settings → Plugins** to rescan.
 
@@ -116,8 +116,9 @@ To have a bot answer @mentions in channels it doesn't own as well, add the `ment
 
 ## Where to go next
 
-- **Games:** the `game` template is a complete little game on the table kit (take 1 to 3 stones; whoever takes the last one wins). Swap in your own rules, board and computer player. Building a Game *(coming soon)* covers seats, the computer opponent, more than two players and the arcade standard.
-- **Pictures, sounds and code that runs in each viewer's client:** coming soon. Meanwhile, see the guides in [`.claude/skills/concord/`](https://github.com/JMThomas00/Concord/tree/main/.claude/skills/concord).
-- **Another language:** a plugin is any program that speaks the protocol in [`sdk/PROTOCOL.md`](https://github.com/JMThomas00/Concord/blob/main/sdk/PROTOCOL.md).
+- **Games:** the `game` template is a complete little game on the table kit (take 1 to 3 stones; whoever takes the last one wins). Swap in your own rules, board and computer player. [[Building a Game]] covers seats, the computer opponent, more than two players and the arcade standard.
+- **Pictures, sounds and code that runs in each viewer's client:** [[Pictures and Sounds]] and [[Client Code]].
+- **Everything the SDK offers:** [[The SDK]]; testing, releasing and common mistakes: [[Testing and Releasing]].
+- **Another language:** a plugin is any program that speaks the protocol: see [[Other Languages]].
 - **With an AI assistant:** the `/concord` skill in [`.claude/skills/concord/`](https://github.com/JMThomas00/Concord/tree/main/.claude/skills/concord) teaches an agent like Claude Code to build, test and package plugins with the SDK.
 - **Examples:** [tic-tac-toe](https://github.com/JMThomas00/concord-tictactoe), [chess](https://github.com/JMThomas00/concord-chess), [dominoes](https://github.com/JMThomas00/concord-dominoes) and [Grape Race](https://github.com/JMThomas00/concord-grape-race) are all open source.
