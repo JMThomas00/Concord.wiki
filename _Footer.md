@@ -1,0 +1,1 @@
+[Releases](https://github.com/JMThomas00/Concord/releases) · [Website](https://concordchat.cc) · [Report a problem](https://github.com/JMThomas00/Concord/issues) · Official server: `server.concordchat.cc`
