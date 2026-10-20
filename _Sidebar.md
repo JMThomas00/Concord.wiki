@@ -37,5 +37,5 @@
 - [[Other Languages]]
 
 **Contributing**
-- Building from Source *(coming soon)*
-- Architecture *(coming soon)*
+- [[Building from Source]]
+- [[Architecture]]

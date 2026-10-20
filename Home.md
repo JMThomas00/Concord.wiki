@@ -11,7 +11,7 @@ The latest release is **v0.1.2**. Every version is on the [Releases](https://git
 | **Chat** on Concord | [[Installing]], then [[First Steps]] and [[Getting Around]]. Then [[Chatting]], [[Voice]], [[Plugins and Games]] and the rest under *Using Concord* in the sidebar. |
 | **Run a server** for your friends or community | [[Running a Server]] (the installer) or [[Running a Server with Docker]], then the rest of *Running a Server* in the sidebar |
 | **Build a plugin**: a bot, a game or your own app in a channel | [[Plugin Quick Start]], then [[The Manifest]], [[The SDK]] and [[Building a Game]] |
-| **Work on Concord** itself | the [README](https://github.com/JMThomas00/Concord#building-from-source) for now. A contributor section is coming. |
+| **Work on Concord** itself | [[Building from Source]] and [[Architecture]] |
 
 ## What's in Concord
 
@@ -30,4 +30,4 @@ The latest release is **v0.1.2**. Every version is on the [Releases](https://git
 
 ## About this wiki
 
-The wiki goes deeper than the [README](https://github.com/JMThomas00/Concord). It's written for four kinds of reader: people chatting, people running a server, plugin authors, and contributors. The sidebar lists every page, including the ones still being written.
+The wiki goes deeper than the [README](https://github.com/JMThomas00/Concord). It's written for four kinds of reader: people chatting, people running a server, plugin authors, and contributors, and the sidebar lists every page. Spotted something wrong or missing? [Open an issue](https://github.com/JMThomas00/Concord/issues).
