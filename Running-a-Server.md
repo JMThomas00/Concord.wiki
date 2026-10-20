@@ -47,7 +47,7 @@ After the review, the installer writes the server's settings, starts it, and che
 | **Plugins** | Install, update and configure plugins (below) |
 | **About** | The server's version and build |
 
-Each section lists its keys at the bottom. **Tab** moves between the section list and its contents; **Esc** closes.
+Each section lists its keys at the bottom. **Tab** moves between the section list and its contents; **Esc** closes. Roles are explained in [[Roles and Permissions]], and members and messages in [[Moderation]].
 
 3. **Invite people.** Give them the address and port, and tell them whether TLS is on (below). Or list the server on the Grapevine so anyone can find it.
 
@@ -61,7 +61,7 @@ Each section lists its keys at the bottom. **Tab** moves between the section lis
   real_ip_header = "CF-Connecting-IP"   # Cloudflare; "X-Forwarded-For" for most others
   ```
 
-  Only set this when the server can be reached **only** through the proxy. Otherwise anyone could send the header and pretend to be someone else.
+  Only set this when the server can be reached **only** through the proxy. Otherwise anyone could send the header and pretend to be someone else. Examples for Caddy, nginx and Cloudflare are in [[Behind a Proxy]].
 
 ## Adding plugins
 
@@ -78,6 +78,8 @@ Other keys in the list:
 - **R** restarts it, **T** turns it on or off, and **X** (twice) uninstalls it.
 
 > A plugin is a program your server runs with its own permissions. Only install plugins you trust.
+
+Everything else about plugins (settings, instances, updates, installing by hand) is in [[Managing Plugins]].
 
 The plugins made alongside Concord are tic-tac-toe, checkers, Tak, chess, Four in a Row, dominoes, Grape Race (a typing race), Reflex (a quick-draw game), Tukan (a kanban board) and Mynah (AI personas). They're all under [JMThomas00](https://github.com/JMThomas00?tab=repositories&q=concord).
 
@@ -101,7 +103,7 @@ public_port = 8080
 description = "Board games and bad puns"
 ```
 
-Optional sections add email (`[mail]`, for verification codes and password resets) and voice relays (`[voice]`, so calls work for people behind strict routers). The Configuration Reference *(coming soon)* covers every setting.
+Optional sections add email (`[mail]`, for verification codes and password resets: see [[Mail and Accounts]]) and voice relays (`[voice]`, so calls work for people behind strict routers: see [[Voice Across Networks]]). The [[Configuration Reference]] covers every setting.
 
 The folder also holds:
 - `concord.db`: the database, with accounts, channels and messages;
@@ -109,7 +111,7 @@ The folder also holds:
 - `PluginData/`: their saved data, kept when a plugin is updated or reinstalled;
 - `plugin-secrets.key`: the key that encrypts plugin passwords and API keys.
 
-Back these up together.
+Back these up together: see [[Backups and Upgrades]].
 
 ## Updating and removing
 

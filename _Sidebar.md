@@ -16,15 +16,15 @@
 **Running a Server**
 - [[Running a Server]]
 - [[Running a Server with Docker]]
-- Configuration Reference *(coming soon)*
-- Behind a Proxy *(coming soon)*
-- Roles and Permissions *(coming soon)*
-- Moderation *(coming soon)*
-- Mail and Accounts *(coming soon)*
-- Voice Across Networks *(coming soon)*
-- Managing Plugins *(coming soon)*
-- The Grapevine *(coming soon)*
-- Backups and Upgrades *(coming soon)*
+- [[Configuration Reference]]
+- [[Behind a Proxy]]
+- [[Roles and Permissions]]
+- [[Moderation]]
+- [[Mail and Accounts]]
+- [[Voice Across Networks]]
+- [[Managing Plugins]]
+- [[The Grapevine]]
+- [[Backups and Upgrades]]
 
 **Building Plugins**
 - [[Plugin Quick Start]]
