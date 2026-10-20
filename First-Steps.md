@@ -14,7 +14,7 @@ The first time, Concord shows its terms. After that it asks three things:
 - **Your email.** Servers send sign-in codes here (if they use email), and it stays on the servers you join.
 - **A password.** It unlocks Concord on this computer, and signs you in to your servers.
 
-That's your **profile**. One profile signs you in to every server you join, and you can keep several profiles on one computer (**Ctrl+P** on the login screen). More on that in Accounts and Profiles *(coming soon)*.
+That's your **profile**. One profile signs you in to every server you join, and you can keep several profiles on one computer (**Ctrl+P** on the login screen). More on that in [[Accounts and Profiles]].
 
 ## 3. Join a server
 

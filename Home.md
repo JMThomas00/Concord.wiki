@@ -8,7 +8,7 @@ The latest release is **v0.1.2**. Every version is on the [Releases](https://git
 
 | You want to… | Read |
 | --- | --- |
-| **Chat** on Concord | [[Installing]], then [[First Steps]] and [[Getting Around]] |
+| **Chat** on Concord | [[Installing]], then [[First Steps]] and [[Getting Around]]. Then [[Chatting]], [[Voice]], [[Plugins and Games]] and the rest under *Using Concord* in the sidebar. |
 | **Run a server** for your friends or community | [[Running a Server]] (the installer) or [[Running a Server with Docker]] |
 | **Build a plugin**: a bot, a game or your own app in a channel | [[Plugin Quick Start]] |
 | **Work on Concord** itself | the [README](https://github.com/JMThomas00/Concord#building-from-source) for now. A contributor section is coming. |

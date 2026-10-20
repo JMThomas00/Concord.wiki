@@ -42,13 +42,15 @@ Type in the message box and press **Enter**. **Ctrl+J** adds a new line.
 
 Type **`/`** to start a command. **`/help`** opens a searchable list of every command.
 
+More on messages, threads, links and notifications: [[Chatting]].
+
 ## Voice
 
 Select a voice channel (`♪`) and press **Enter** to join it. **Enter** again leaves.
 - **Ctrl+M** mutes you; **Ctrl+D** deafens you (you hear nobody, and nobody hears you).
 - **Each person's volume:** Tab to the member list, select someone in the call, and press **← / →**.
 
-Your call stays connected while you look at other servers. The status bar shows where you are, such as `🔊 The Vineyard › Lounge`.
+Your call stays connected while you look at other servers. The status bar shows where you are, such as `🔊 The Vineyard › Lounge`. More: [[Voice]].
 
 ## Plugin channels
 
@@ -60,7 +62,7 @@ Plugin channels show the plugin's own screen (a game, a board, a terminal app) i
 - **Esc and Shift+Tab** take you back to the channel list, and **Tab** on to the members. A plugin can borrow these keys while it needs them (to cancel something, or to fill in a form). The pane's title always says how to leave.
 - **Ctrl+]** always hands your keys back to Concord, whatever the plugin is doing.
 
-Leaving the pane doesn't close it: it keeps updating while you chat elsewhere on the server.
+Leaving the pane doesn't close it: it keeps updating while your focus is elsewhere. Switching channel closes it. More: [[Plugins and Games]].
 
 ## Settings and server settings
 
@@ -92,4 +94,4 @@ Leaving the pane doesn't close it: it keeps updating while you chat elsewhere on
 
 **On the login screen:** `Ctrl+P` profiles, `Ctrl+F` forgot password, `Ctrl+U` updates, `Ctrl+G` browse the Grapevine, `Ctrl+R` a new banner.
 
-The complete list is in **Settings → Help & Guide**, and `/help` covers the slash commands.
+Every key and command: [[Shortcuts and Commands]].

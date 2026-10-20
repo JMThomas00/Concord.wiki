@@ -4,14 +4,14 @@
 - [[Installing]]
 - [[First Steps]]
 - [[Getting Around]]
-- Chatting *(coming soon)*
-- Voice *(coming soon)*
-- Files *(coming soon)*
-- Plugins and Games *(coming soon)*
-- Settings and Themes *(coming soon)*
-- Accounts and Profiles *(coming soon)*
-- Shortcuts and Commands *(coming soon)*
-- Troubleshooting *(coming soon)*
+- [[Chatting]]
+- [[Voice]]
+- [[Sharing Files]]
+- [[Plugins and Games]]
+- [[Settings and Themes]]
+- [[Accounts and Profiles]]
+- [[Shortcuts and Commands]]
+- [[Troubleshooting]]
 
 **Running a Server**
 - [[Running a Server]]
