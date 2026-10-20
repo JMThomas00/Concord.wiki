@@ -72,7 +72,7 @@ A few things to try next:
 - **Tab** moves between panels: the server list, channels, messages and members. [[Getting Around]] covers the whole window.
 - **`/help`** lists every slash command, with search.
 - **Ctrl+T** opens the theme browser, with every theme previewed live.
-- **Settings → Help & Guide** (**Ctrl+S**) is the full in-app guide.
+- **Settings → Help & Guide** (**Ctrl+S**) is a quick guide to the keys, inside Concord.
 
 ## Running your own server?
 

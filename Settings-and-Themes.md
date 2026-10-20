@@ -110,4 +110,4 @@ Your Concord's version and build, and the current server's. Also on this page:
 
 ## Help & Guide
 
-The full guide, inside Concord.
+A quick guide inside Concord: how to get around and the keys worth knowing, with the wiki's pages named for the rest. [[Shortcuts and Commands]] has every key and command.

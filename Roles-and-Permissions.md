@@ -17,7 +17,7 @@ Two kinds of member skip every check:
 
 The list's order sets the order roles appear in the member list.
 
-From the chat box (with the **Manage Roles** permission):
+From the chat box (with the **Manage Roles** permission; giving, taking or changing an administrator role needs **Administrator**, see below):
 - `/create-role <name> [text|moderator|admin]` makes a role, optionally from a preset;
 - `/role assign @someone <role>` and `/role remove @someone <role>` give and take roles;
 - `/roles` lists them.
@@ -29,7 +29,7 @@ You can also press **Enter** on someone in the member list, then **R** to give a
 | Preset | Permissions |
 | --- | --- |
 | **text** | View channels, send messages, read history, add reactions, embed links, attach files |
-| **moderator** | Everything in *text*, plus manage messages, kick members, mute members, move members, manage titles, pin messages |
+| **moderator** | Everything in *text*, plus manage channels, manage messages, kick members, mute, deafen and move members, manage titles, pin messages |
 | **admin** | Administrator: everything |
 
 A new role without a preset gets the *text* permissions.
@@ -40,33 +40,34 @@ A new role without a preset gets the *text* permissions.
 
 A new server's @everyone can:
 - view channels, send messages and read history;
-- **manage channels**: create, rename, move and delete them;
 - change their own nickname;
 - join voice, speak and use voice activity.
 
-> **Running a public server?** Take **Manage Channels** away from @everyone, so only your moderators can create and delete channels.
+Creating, deleting and locking channels is for moderators and up. (Before v0.1.3, @everyone had **Manage Channels**; updating takes it away once, and moderator roles made from the preset gain it. Give it back to @everyone if you want everyone to have it.)
 
 ## Who can moderate whom
 
-Roles have a rank, from their position in the list. Concord only offers to kick, ban or mute members whose highest role ranks below yours. Administrators can moderate anyone who isn't an administrator, and nobody can moderate the owner.
+Roles have a rank, from their position in the list. You can only kick, ban, mute, time out or move members whose highest role ranks below yours. Administrators can moderate anyone who isn't an administrator, and nobody can moderate the owner. The server checks this too (since v0.1.3), not just the menus.
+
+**Only administrators make administrators.** Giving or taking a role that has **Administrator**, creating one, or changing or deleting one needs Administrator yourself (or being the owner). Manage Roles covers every other role.
 
 ## What each permission does
 
-Concord's permission list includes a few that are planned but not built yet. The table says which ones the server actually checks today.
+Concord's permission list includes a few that are planned but not built yet. The table says which ones the server actually checks today (v0.1.3); the Roles editor marks the others "(not yet)".
 
 ### General
 
 | Permission | Lets a member | Checked |
 | --- | --- | --- |
-| **View Channels** | See channels (and open plugin panes and threads) | Yes |
+| **View Channels** | Open plugin panes and threads | Partly: channels aren't hidden without it yet |
 | **Manage Channels** | Create, rename, move, reorder and delete channels and groups, lock and unlock them, and change channel overrides | Yes |
-| **Manage Roles** | Create, edit and delete roles, and give or take them | Yes |
+| **Manage Roles** | Create, edit and delete roles, and give or take them (administrator roles need Administrator) | Yes |
 | **Manage Server** | (planned) | Not yet |
 | **Create Invite** | (planned: invites aren't built yet) | Not yet |
 | **Kick Members** | `/kick` and `/timeout` | Yes |
 | **Ban Members** | `/ban` and `/unban` | Yes |
 | **Change Nickname** | Set their own nickname with `/nick` | Yes |
-| **Manage Titles** | Give others titles (`/title`) and change others' nicknames | Yes |
+| **Manage Titles** | Give others titles (`/title`) | Yes |
 | **Manage Plugins** | Install, update, remove and configure plugins | Yes |
 
 ### Text channels
@@ -77,7 +78,7 @@ Concord's permission list includes a few that are planned but not built yet. The
 | **Attach Files** | Share files with `/attach` | Yes |
 | **Mention Everyone** | Notify everyone with `@everyone` | Yes |
 | **Manage Messages** | Delete anyone's messages, post in locked channels, and set message retention | Yes |
-| **Pin Messages** | Pin and unpin | Not yet: at the moment anyone can pin |
+| **Pin Messages** | Pin and unpin (Manage Messages also can) | Yes, since v0.1.3 |
 | **Send Messages in Threads**, **Create Threads** | (planned) | Not yet: anyone who can post can use threads |
 | **Embed Links**, **Add Reactions**, **Use External Emoji**, **Read Message History** | (planned) | Not yet |
 
@@ -87,15 +88,16 @@ Concord's permission list includes a few that are planned but not built yet. The
 | --- | --- | --- |
 | **Connect** | Join voice channels | Yes |
 | **Speak** | Talk in voice. Without it, members join server-muted. | Yes |
-| **Mute Members** | Server-mute people in chat or voice, server-deafen them, and move them between voice channels | Yes |
-| **Deafen Members**, **Move Members** | (covered by Mute Members for now) | Not yet |
+| **Mute Members** | Server-mute people in chat or voice | Yes |
+| **Deafen Members** | Server-deafen people in voice | Yes, since v0.1.3 (before, Mute Members) |
+| **Move Members** | Move people to another voice channel | Yes, since v0.1.3 (before, Mute Members) |
 | **Use Voice Activity** | (planned) | Not yet |
 
 ### Special
 
 | Permission | Lets a member | Checked |
 | --- | --- | --- |
-| **Administrator** | Everything, skipping every other check, including running a manual prune | Yes |
+| **Administrator** | Everything, skipping every other check, including running a manual prune and making other administrators | Yes |
 
 ## Per-channel overrides
 
@@ -109,6 +111,6 @@ When rules disagree, the most specific wins:
 
 Owners and administrators ignore overrides.
 
-The override editor currently offers **Send Messages**. Concord's server also applies overrides to Attach Files, View Channels, Connect and Speak, and the editor will offer those as it catches up.
+The override editor offers **Send Messages**, **Attach Files**, **Pin Messages**, **Connect** and **Speak** (before v0.1.3, only Send Messages).
 
 **Locking** is simpler than an override: `/lock` (with Manage Channels) makes a channel read-only for everyone except people with **Manage Messages**, and `/unlock` opens it again. A locked channel shows 🔒.

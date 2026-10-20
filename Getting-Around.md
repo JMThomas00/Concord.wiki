@@ -66,7 +66,7 @@ Leaving the pane doesn't close it: it keeps updating while your focus is elsewhe
 
 ## Settings and server settings
 
-- **Ctrl+S** opens your **Settings**: theme, notifications, display, audio, your server list (Manage Servers), About, and the full Help & Guide.
+- **Ctrl+S** opens your **Settings**: theme, notifications, display, audio, your server list (Manage Servers), About, and the Help & Guide.
 - **Ctrl+T** jumps straight to the theme browser. **↑ / ↓** preview each theme live; **Enter** applies it.
 - **Ctrl+B** opens **Server Settings** for the current server, if you're an admin there: channels, roles, members, messages, plugins and the server's own About.
 

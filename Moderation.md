@@ -10,17 +10,22 @@ Press **Enter** on someone in the member list for their menu, or use a command:
 | **Kick** | `/kick @someone [reason]` | Kick Members | A 5-second warning in the channel, then they're disconnected. They stay a member and can sign straight back in: a warning shot. |
 | **Time out** | `/timeout @someone <minutes>` | Kick Members | Removed, and kept out for that long |
 | **Ban** | `/ban @someone [reason]` | Ban Members | Removed, and kept out until `/unban @someone` |
-| **Voice mute / deafen** | `/mute-voice @someone`, `/deafen-voice @someone` | Mute Members | Silenced (or made unable to hear) in voice. `/unmute-voice @someone` lifts both. |
-| **Move in voice** | `/move-voice @someone <channel>` | Mute Members | Moved to another voice channel |
+| **Voice mute** | `/mute-voice @someone` | Mute Members | Silenced in voice. `/unmute-voice @someone` lifts it. |
+| **Voice deafen** | `/deafen-voice @someone` | Deafen Members | Unable to hear (or speak) in voice. `/unmute-voice @someone` lifts it. |
+| **Move in voice** | `/move-voice @someone <channel>` | Move Members | Moved to another voice channel |
 
 Kicks, bans and timeouts sign the member out on every device at once.
+
+**The usual escalation:** a kick is a warning shot. If the behaviour carries on, a timeout; if it still doesn't improve, a ban.
+
+You can only act on members whose highest role ranks below yours (see [Who can moderate whom](Roles-and-Permissions#who-can-moderate-whom)), and never on the owner.
 
 **Ctrl+B → Members** lists everyone who's joined: their roles, whether they're muted, and how many times they've been kicked. **F** filters the list and **S** searches it. The actions for the selected member are listed at the bottom.
 
 ## Messages
 
 - **Delete a message:** **Alt+M**, select it, **D**. With **Manage Messages** you can delete anyone's; everyone can delete their own within 24 hours.
-- **Lock a channel** so only people with Manage Messages can post: `/lock`, and `/unlock` to open it. Locking needs **Manage Channels**.
+- **Lock a channel** so only people with Manage Messages can post: `/lock`, and `/unlock` to open it. Locking needs **Manage Channels** (moderators and up).
 - **Pin** something everyone should see: `/pin [N]` pins the Nth most recent message (the newest if you leave it out), and `/unpin [N]` takes it down. Pinned messages show above the conversation.
 
 Deleted messages disappear for everyone, but the server keeps a record of them.

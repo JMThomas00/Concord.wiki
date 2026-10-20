@@ -14,7 +14,7 @@ Every setting in a server's `concord-server.toml` and a hub's `grapevine-hub.tom
 | --- | --- | --- |
 | `host` | `"0.0.0.0"` | The address to listen on. `0.0.0.0` is every network interface; `127.0.0.1` is this computer only (for a server behind a proxy on the same machine). |
 | `port` | `8080` | The port to listen on |
-| `server_name` | `"Concord Server"` | The server's name when it's created, and its name on the Grapevine and in emails. **Changing it later renames the Grapevine listing and emails, but not the name members already see.** |
+| `server_name` | `"Concord Server"` | The server's name: what members see, the Grapevine listing and emails. Change it and restart to rename the server (before v0.1.3, a change didn't reach the name members see). |
 | `database_path` | `"concord.db"` | The SQLite database, relative to the server's folder |
 | `plugins_dir` | `"Plugins"` | Where plugins are installed. Their saved data goes in `PluginData/` next to it. |
 | `admin_email` | (none) | The account with this email is made an admin, once its email is verified (on servers that send email). The first account created is the owner either way. |
