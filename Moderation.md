@@ -7,7 +7,7 @@ Press **Enter** on someone in the member list for their menu, or use a command:
 | Action | Command | Permission | What happens |
 | --- | --- | --- | --- |
 | **Mute** | `/mute @someone [minutes]` | Mute Members | They can't post. Without minutes, until `/unmute @someone`. |
-| **Kick** | `/kick @someone [reason]` | Kick Members | They're signed out and removed from the server. They can come back. |
+| **Kick** | `/kick @someone [reason]` | Kick Members | A 5-second warning in the channel, then they're disconnected. They stay a member and can sign straight back in: a warning shot. |
 | **Time out** | `/timeout @someone <minutes>` | Kick Members | Removed, and kept out for that long |
 | **Ban** | `/ban @someone [reason]` | Ban Members | Removed, and kept out until `/unban @someone` |
 | **Voice mute / deafen** | `/mute-voice @someone`, `/deafen-voice @someone` | Mute Members | Silenced (or made unable to hear) in voice. `/unmute-voice @someone` lifts both. |
