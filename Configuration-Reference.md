@@ -79,6 +79,36 @@ How voice calls get through difficult networks. See [[Voice Across Networks]].
 
 Use at most one of the three TURN options.
 
+### `[backups]` (v0.2.0)
+
+Encrypted backups, taken by the server itself. See [[Backups and Upgrades]].
+
+| Setting | Default | What it does |
+| --- | --- | --- |
+| `every_hours` | `24` | How often to back up. `0`: only when an administrator presses **B** on Server Settings → About. The newest ten are kept. |
+
+### `[database]` (v0.2.0)
+
+Encryption of the database on disk. See [[Backups and Upgrades]] and [[What Concord Protects]].
+
+| Setting | Default | What it does |
+| --- | --- | --- |
+| `encrypt` | `true` | Encrypt a **new** database. It changes nothing about an existing one: use `--encrypt-database`. |
+| `key_file` | `concord-database.key` beside this file | Where the key is. The `CONCORD_DATABASE_KEY_FILE` environment variable wins over it (Docker uses that). |
+| `ask_passphrase` | `false` | No key file: type a passphrase every time the server starts. It can't restart by itself then. |
+
+### `[tor]` (v0.2.0)
+
+A `.onion` address. See [[Running a Server on Tor]].
+
+| Setting | Default | What it does |
+| --- | --- | --- |
+| `enabled` | `false` | Run tor and give the server an onion address |
+| `only` | `false` | Listen on `127.0.0.1` only, so Tor is the only way in |
+| `client_auth` | `true` | Only people with the access key from an invite can find the server |
+| `grapevine` | `false` | List the server's normal address on the Grapevine anyway (never with `only`) |
+| `tor_path` | found on the `PATH` | The tor program |
+
 ### A complete example
 
 ```toml
@@ -112,6 +142,15 @@ from = "The Vineyard <concord@example.com>"
 [voice]
 cloudflare_turn_key_id = "..."
 cloudflare_turn_token = "..."
+
+[backups]
+every_hours = 24
+
+[database]
+key_file = "/home/you/.concord/keys/concord-database.key"
+
+[tor]
+enabled = true
 ```
 
 ### Command-line flags
@@ -124,6 +163,10 @@ cloudflare_turn_token = "..."
 | `--debug` | More detailed logging |
 | `--test-mail <address>` | Send a test email with the `[mail]` settings, then exit |
 | `--reset-password <email>` | Give that account a temporary password and sign it out everywhere, then exit |
+| `--backup-key` | Print the key that opens this server's backups, then exit |
+| `--open-backup <file>` | Decrypt and unpack a backup, then exit. `--to <folder>` (a new folder; default: the backup's name), `--key <file or key>` (default: this server's `backup.key`) |
+| `--encrypt-database` | Encrypt an unencrypted database, keeping the original aside (stop the server first), then exit |
+| `--decrypt-database` | Turn an encrypted database back into an unencrypted one (stop the server first), then exit |
 
 ## The hub: `grapevine-hub.toml`
 

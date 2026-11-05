@@ -27,6 +27,8 @@ The server then registers with the hub and checks in every 30 seconds with how m
 
 To stop listing it, set `enabled = false` and restart.
 
+**Servers on Tor aren't listed** unless their owner asks (`[tor] grapevine = true`), and then only by their normal address: a listing would tell everyone the server exists. See [[Running a Server on Tor]].
+
 ## How joining keeps your address private
 
 A listing shows the server's name, description, category, tags and member counts, **never its address**. When someone joins:

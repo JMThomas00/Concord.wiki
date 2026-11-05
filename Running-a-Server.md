@@ -63,6 +63,8 @@ Each section lists its keys at the bottom. **Tab** moves between the section lis
 
   Only set this when the server can be reached **only** through the proxy. Otherwise anyone could send the header and pretend to be someone else. Examples for Caddy, nginx and Cloudflare are in [[Behind a Proxy]].
 
+- **Over Tor, with nothing to forward:** give the server a `.onion` address. It works behind any router, hides where the server is, and only people with an invite can find it. See [[Running a Server on Tor]].
+
 ## Adding plugins
 
 Plugins add channels with games, boards or bots. You need to be the owner, or have the **Manage Plugins** permission.

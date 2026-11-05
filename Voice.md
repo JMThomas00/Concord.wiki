@@ -47,6 +47,7 @@ Changing your devices while you're in a call takes effect when you leave and joi
 - Audio is Opus at 48 kHz in 20 ms frames, with error correction built in, so a dropped packet is barely heard.
 - Your sound is cleaned up before it leaves: echo cancellation, gain, a low-cut filter (below 80 Hz), noise suppression, then levelling.
 - **Everyone in a call needs a current version of Concord:** older versions can't play the newer audio packets.
+- **Not over Tor:** calls connect people's computers directly, which shows each person's IP address to the others, so voice is off for a server you reach over Tor (see [[Using Tor]]).
 
 ## When voice won't connect
 

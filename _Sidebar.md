@@ -10,6 +10,8 @@
 - [[Plugins and Games]]
 - [[Settings and Themes]]
 - [[Accounts and Profiles]]
+- [[Using Tor]]
+- [[What Concord Protects]]
 - [[Shortcuts and Commands]]
 - [[Troubleshooting]]
 
@@ -25,6 +27,7 @@
 - [[Managing Plugins]]
 - [[The Grapevine]]
 - [[Backups and Upgrades]]
+- [[Running a Server on Tor]]
 
 **Building Plugins**
 - [[Plugin Quick Start]]

@@ -21,6 +21,8 @@ The latest release is **v0.1.2**. Every version is on the [Releases](https://git
 - **Voice channels**, directly between the people in the call, with noise suppression and per-person volume.
 - **Files shared peer to peer:** nothing is stored on the server.
 - **Plugins and games:** chess, checkers, Tak, tic-tac-toe, Four in a Row, dominoes and a typing race, plus a kanban board and AI personas. Server admins install them from inside Concord, and anyone can build one with the SDK.
+- **Tor:** give a server a private `.onion` address only invited people can find, and connect through Tor yourself, with bridges where Tor is blocked. See [[Using Tor]], [[Running a Server on Tor]] and [[What Concord Protects]].
+- **Encrypted at rest:** new servers encrypt their database and back themselves up, encrypted.
 - **The Grapevine:** an optional directory of public servers you can browse and join from the client.
 - **40+ themes**, switched live, plus your own.
 

@@ -32,4 +32,8 @@ The status bar shows the download's progress, and says when it's finished.
 
 ## How it works
 
-The sender's and downloader's Concord connect to each other directly (WebRTC, the same way voice does), with the server only introducing them. The file then streams across that connection, so it's as private as a voice call: the server never sees what's in it.
+The sender's and downloader's Concord connect to each other directly (WebRTC, the same way voice does), with the server only introducing them. The file then streams across that connection, so it's as private as a voice call: the server never sees what's in it. A direct connection does show each of you the other's IP address.
+
+## Over Tor (v0.2.0)
+
+When either of you is connected over Tor, a direct connection would show your address, so **the file goes through the server instead**. The server passes it along in pieces without keeping it, and Concord checks the file is exactly what was shared, as it always does. This happens by itself: `/download` says *through the server (Tor)*. It's slower than a direct transfer, and the server's admin could see the file as it passes. Both of you need v0.2.0 or later. See [[Using Tor]].

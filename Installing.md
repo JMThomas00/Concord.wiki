@@ -31,8 +31,9 @@ Either one downloads the installer for your computer from the latest release, ch
    | Server | `%USERPROFILE%\Concord\Server` | `~/concord/server` |
    | Hub | `%USERPROFILE%\Concord\Hub` | `~/concord/hub` |
 
-3. **For a server or hub:** its name, port and start-up mode, and whether to list it on the Grapevine. [[Running a Server]] goes through these.
-4. **A review** of everything it's about to do. You can install, change your answers, or quit.
+3. **For the client:** how Concord should connect: normally, also through Tor for `.onion` servers, or everything through Tor. Any answer but *Normally* installs tor. See [[Using Tor]].
+4. **For a server or hub:** its name, port and start-up mode, whether to reach the server over Tor too, and whether to list it on the Grapevine. [[Running a Server]] and [[Running a Server on Tor]] go through these.
+5. **A review** of everything it's about to do. You can install, change your answers, or quit.
 
 Then it works through a checklist, with a running commentary from the grapes.
 

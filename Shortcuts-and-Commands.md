@@ -98,6 +98,7 @@ Every key and slash command in one place. In Concord, `/help` searches the comma
 | Roles | `C` create, `E` edit, `P` permissions, `D` delete |
 | Members | `F` filter, `S` search, plus the actions listed at the bottom |
 | Plugins | `I` install, `U` update, `R` restart, `T` on/off, `X` uninstall (twice), `S` rescan, `Enter` the plugin's page |
+| About | `B` back up now, `K` show the backup key (`C` copies it), `T` new Tor access key (twice), `R` restart (twice), `U` update (twice), `S` check again |
 
 ## Slash commands
 

@@ -99,6 +99,7 @@ Your server list:
 | **P** | Ping it |
 | **S** | Its own notification sounds |
 | **B** | Browse the Grapevine for public servers |
+| **O** | Switch a server between its normal address and its `.onion` address (v0.2.0; see [[Using Tor]]) |
 | **Shift+↑ / ↓** | Reorder |
 
 ## About
@@ -107,6 +108,10 @@ Your Concord's version and build, and the current server's. Also on this page:
 - **Your mood:** the five-character code that decided how this launch looked. **L** locks a mood you like, and **N** picks a new one.
 - **Your collection:** how many loading screens, banners, backgrounds, grape styles, screensavers and easter eggs you've seen.
 - **Achievements:** press **A** to open them, with every game's achievements and leaderboards (see [Achievements and leaderboards](Plugins-and-Games#achievements-and-leaderboards)).
+
+## Network (v0.2.0)
+
+Tor: whether to use it **where needed** (`.onion` servers, and servers switched to it with **O** in Manage Servers) or for **everything**, and **bridges** (Snowflake, obfs4 or your own) for places that block Tor. It shows how tor is doing, and **T** starts it now. Everything is on [[Using Tor]].
 
 ## Help & Guide
 
